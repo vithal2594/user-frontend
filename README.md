@@ -1,3 +1,33 @@
+
+
+
+# users-frontend
+
+React single-page app for searching users (frontend for Users API project).
+
+## Features
+- Global search bar (activates on Enter or search icon).
+- Calls backend API `/users/search?query=...` if `REACT_APP_API_BASE_URL` is set.
+- Falls back to `https://dummyjson.com/users` and client-side filter if backend is not present (good for local dev).
+- Displays results in a responsive grid.
+- Client-side sorting (age asc/desc) and filtering (role).
+- Uses React Query for fetching/caching.
+- Material UI for layout and responsive design.
+- Unit tests with React Testing Library.
+
+## Setup
+1. Install dependencies:
+```bash
+npm install
+
+
+
+
+
+
+
+
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).

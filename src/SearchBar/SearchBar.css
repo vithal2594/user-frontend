@@ -1,0 +1,18 @@
+.search-root {
+  width: 100%;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.MuiOutlinedInput-root {
+  border-radius: 50px !important;
+  background: #fff;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+}
+
+.search-hint {
+  font-size: 13px;
+  color: #777;
+  margin-top: 8px;
+  text-align: center;
+}

@@ -1,0 +1,11 @@
+.search-root {
+  width: 100%;
+  max-width: 820px;
+  margin: 0 auto;
+}
+.search-hint {
+  font-size: 12px;
+  color: #666;
+  margin-top: 6px;
+  text-align: center;
+}
